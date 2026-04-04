@@ -3,6 +3,6 @@ pandas
 scipy
 matplotlib
 statsmodels
-fooof
-mne
+tqdm
+specparam
 jupyter
