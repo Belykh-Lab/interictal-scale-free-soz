@@ -1,4 +1,4 @@
-# interictal-scale-free-soz
+## interictal-scale-free-soz
 
 Code for preprocessing, spectral parameterization, statistical analysis, and figure generation for the manuscript:
 
