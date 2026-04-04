@@ -1,2 +1,2 @@
-# Processed data
-This folder contains processed tables and derived features used in the final analyses.
+### Processed data
+This folder contains processed files used in the final analyses.
