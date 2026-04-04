@@ -17,8 +17,7 @@ The intracranial EEG data analyzed in this project are publicly available from O
 - `notebooks/` reproducible analysis notebooks
   - `01_psd_and_fooof_broadband_parameter_extraction.ipynb`
   - `02_patient_level_analyses.ipynb`
-- `processed_data/` processed tables used in the paper
-- `requirements.txt` Python package requirements
+- `requirements.txt` Python package requirements, including the FOOOF/specparam package and related analysis dependencies
 
 ## Notebook description
 
