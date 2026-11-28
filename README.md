@@ -47,6 +47,6 @@ Install dependencies with:
 
 ```bash
 pip install -r requirements.txt
-
 ## Status
-This repository is being prepared for public release and will be made public upon publication.
+This repository is publicly available and accompanies the manuscript published in Communications Medicine.
+
